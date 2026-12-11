@@ -3,7 +3,7 @@
 #
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
-FROM nginx:1.31.8-alpine
+FROM nginx:1.31.10-alpine
 
 RUN set -x \
     && apkArch="$(cat /etc/apk/arch)" \
